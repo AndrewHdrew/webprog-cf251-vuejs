@@ -1,9 +1,27 @@
 <template>
-  <h1>Food</h1>
-  <food-item />
-  <food-item2 />
+  <div class="food">
+    <h2>{{ name }}</h2>
+    <p>{{ message }}</p>
+  </div>
 </template>
 
-<script></script>
+<script>
+export default {
+  data() {
+    return {
+      name: 'Apples',
+      message: 'I like apples'
+    }
+  }
+}
+</script>
 
-<style></style>
+<style scoped>
+  .food {
+    display: inline-block;
+    border: dashed black 1px;
+    margin: 10px;
+    padding: 10px;
+    background-color: red;
+  }
+</style>
